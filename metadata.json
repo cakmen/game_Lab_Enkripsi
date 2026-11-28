@@ -1,0 +1,6 @@
+{
+  "name": "CYBER LAB: Misi Penyelamatan Data",
+  "description": "Game edukasi petualangan 3D interaktif tentang enkripsi, dekripsi, sandi Caesar, kunci rahasia, dan keamanan data untuk siswa SMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
